@@ -1,12 +1,20 @@
 # Expense Tracker
 
-Stores a list of expenses and prints them.
+A small menu program to add expenses, view them and see the total.
 
-## What U learned
+## What we learned
 
-- Strings, integers, floats, lists, dictionaries
-- Functions and loops
+- Strings, numbers, lists and dictionaries
+- Functions, loops and `if / elif / else`
+- Taking input from the user
 
 ## Run it
 
-Run `uv run main.py` inside this folder.
+```bash
+uv run main.py
+```
+
+## Limits for now
+
+- Expenses disappear when the program closes
+- Typing text as an amount crashes it
