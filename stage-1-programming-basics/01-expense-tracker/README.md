@@ -2,7 +2,7 @@
 
 Stores a list of expenses and prints them.
 
-## What I learned
+## What U learned
 
 - Strings, integers, floats, lists, dictionaries
 - Functions and loops
