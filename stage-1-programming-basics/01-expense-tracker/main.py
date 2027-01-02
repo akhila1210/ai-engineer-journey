@@ -15,8 +15,6 @@ def show_total():
         total += expense["amount"]
     print(f"Total: ${total:.2f}")
 
-# A menu that takes your input
-
 while True:
     print("\n1. Add expense 2. Show expenses 3. Total 4. Exit")
     choice = input("Choose: ")
